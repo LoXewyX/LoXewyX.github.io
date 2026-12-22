@@ -1,24 +1,35 @@
-import { amount, achievements } from '@/signals/achievements';
+import { profile } from '@/data/content';
+import { Icon } from './Icon';
 
-function Footer() {
+export function Footer({ signalLost = false }: { signalLost?: boolean }) {
   return (
-    <footer className='py-8'>
-      <div className='container mx-auto text-center px-4'>
-        <p>&copy; 2024 Luis Ruiz. All rights reserved.</p>
-        <p>
-          Total achievements: {amount.value}/{achievements.value.length}
-          <span className='mx-2'>|</span>
-          <kbd class='px-1 py-0.5 text-xs font-semibold text-gray-800 bg-gray-100 border border-gray-200 rounded-lg dark:bg-gray-600 dark:text-gray-100 dark:border-gray-500'>
-            Shift
-          </kbd>{' '}
-          +{' '}
-          <kbd class='px-1 py-0.5 text-xs font-semibold text-gray-800 bg-gray-100 border border-gray-200 rounded-lg dark:bg-gray-600 dark:text-gray-100 dark:border-gray-500'>
-            Tab
-          </kbd>
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a class="brand" href="#inicio" aria-label="LoXewyX, volver al inicio">
+          <span class="brand__mark brand__mark--small">
+            <img src="/logo.svg" alt="" width="28" height="28" />
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">LOXEWYX</span>
+          </span>
+        </a>
+
+        <p class="site-footer__copy">
+          © 2026 Luis Ruiz Caracuel. Construido con Preact, Three.js y Vite.
         </p>
+
+        <div class="site-footer__meta">
+          <span class={`signal-status ${signalLost ? 'is-lost' : ''}`} aria-hidden="true">
+            <span class="signal-status__dot" />
+            <span>{signalLost ? 'Señal perdida' : 'Señal estable'}</span>
+          </span>
+          <span>{profile.location}</span>
+          <a href="#inicio" class="site-footer__top">
+            <span>Volver arriba</span>
+            <Icon name="arrowDown" size={15} class="site-footer__top-icon" />
+          </a>
+        </div>
       </div>
     </footer>
   );
 }
-
-export default Footer;

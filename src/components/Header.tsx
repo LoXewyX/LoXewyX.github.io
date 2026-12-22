@@ -1,111 +1,192 @@
-import { signal } from '@preact/signals';
-import { Menu } from 'react-feather';
-import {
-  EAchievement,
-  achievements,
-  unlockAchievement,
-  amount,
-} from '@/signals/achievements';
-import { openAchsMenu } from '@/signals/achievementsMenu';
-import { isSecretPageEnabled } from '@/signals/secret';
-import '@/styles/Header.scss';
+import { useEffect, useRef, useState } from 'preact/hooks';
+import { navItems, profile } from '@/data/content';
+import { Icon } from './Icon';
 
-const openMenu = signal<boolean>(false);
+export function Header() {
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [activeHref, setActiveHref] = useState('#inicio');
+  const progressRef = useRef<HTMLDivElement>(null);
+  const logoClicks = useRef(0);
+  const logoTimer = useRef<number | undefined>(undefined);
 
-function Header() {
-  const handleMobileMenuClick = () => {
-    openMenu.value = !openMenu.value;
+  // Easter egg: click the logo seven times.
+  const onLogoClick = () => {
+    logoClicks.current += 1;
+    if (logoClicks.current < 7) return;
+    logoClicks.current = 0;
+    const mark = document.querySelector<HTMLElement>('.site-header .brand__mark');
+    if (!mark) return;
+    mark.classList.add('is-spin');
+    if (logoTimer.current) window.clearTimeout(logoTimer.current);
+    logoTimer.current = window.setTimeout(() => mark.classList.remove('is-spin'), 950);
+    window.dispatchEvent(
+      new CustomEvent('loxe:toast', { detail: 'LOGO DESBLOQUEADO: GRAVEDAD CERO' }),
+    );
   };
 
+  useEffect(() => {
+    let rafId = 0;
+
+    const update = () => {
+      rafId = 0;
+      setScrolled(window.scrollY > 24);
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollable > 0 ? Math.min(1, window.scrollY / scrollable) : 0;
+      if (progressRef.current) {
+        progressRef.current.style.transform = `scaleX(${progress})`;
+      }
+    };
+
+    const onScroll = () => {
+      if (!rafId) rafId = requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, []);
+
+  useEffect(() => {
+    const sectionIds = ['inicio', 'perfil', ...navItems.map((item) => item.href.slice(1))];
+    const sections = sectionIds
+      .map((id) => document.getElementById(id))
+      .filter((section): section is HTMLElement => Boolean(section));
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (visible?.target.id) setActiveHref(`#${visible.target.id}`);
+      },
+      { rootMargin: '-35% 0px -55% 0px', threshold: 0 },
+    );
+
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    document.body.classList.toggle('menu-open', menuOpen);
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMenuOpen(false);
+    };
+
+    const onResize = () => {
+      if (window.innerWidth >= 960) setMenuOpen(false);
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+    window.addEventListener('resize', onResize);
+
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      window.removeEventListener('resize', onResize);
+    };
+  }, [menuOpen]);
+
+  useEffect(
+    () => () => {
+      document.body.classList.remove('menu-open');
+      if (logoTimer.current) window.clearTimeout(logoTimer.current);
+    },
+    [],
+  );
+
   return (
-    <header className='fixed top-0 left-0 right-0 z-10 bg-white bg-opacity-5 backdrop-blur-md px-2 shadow-xl'>
-      <nav className='container mx-auto px-4 py-4 flex justify-between items-center'>
-        <div
-          id='nickname'
-          className='flex cursor-pointer'
-          onClick={() => unlockAchievement(EAchievement.THATS_ME)}
+    <header class={`site-header ${scrolled ? 'is-scrolled' : ''} ${menuOpen ? 'is-open' : ''}`}>
+      <div class="site-header__progress" ref={progressRef} aria-hidden="true" />
+      <div class="container site-header__inner">
+        <a
+          class="brand"
+          href="#inicio"
+          aria-label="LoXewyX, volver al inicio"
+          onClick={() => {
+            setMenuOpen(false);
+            onLogoClick();
+          }}
         >
-          <img className='mr-2' src='/img/logo.svg' alt='Logo' />
-          <div className='text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600'>
-            LoXewyX
-          </div>
-        </div>
+          <span class="brand__mark">
+            <img src="/logo.svg" alt="" width="36" height="36" />
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">LOXEWYX</span>
+          </span>
+        </a>
 
-        {/* Toggle Button */}
-        <div
-          className='md:hidden cursor-pointer'
-          onClick={handleMobileMenuClick}
-        >
-          <Menu />
-        </div>
-
-        {/* Desktop menu */}
-        <div className='hidden md:flex md:flex-row space-x-4'>
-          {['Home', 'Skills', 'Projects', 'Certifications'].map((item) => (
+        <nav class="site-nav" aria-label="Navegación principal">
+          {navItems.map((item) => (
             <a
-              key={item}
-              href={`#${item.toLowerCase()}`}
-              className='hover:text-purple-400 transition-colors'
+              key={item.href}
+              class={`site-nav__link ${activeHref === item.href ? 'is-active' : ''}`}
+              href={item.href}
+              aria-current={activeHref === item.href ? 'location' : undefined}
             >
-              {item}
+              {item.label}
             </a>
           ))}
-          {amount.value === achievements.value.length ? (
-            <a
-              href='/secret'
-              className='text-purple-400 transition-colors'
-              style={{
-                animation: 'hueRotate 5s infinite linear',
-              }}
-              onClick={() => (isSecretPageEnabled.value = true)}
-            >
-              ???
-            </a>
-          ) : (
-            <></>
-          )}
-        </div>
+        </nav>
 
-        {/* Mobile full-screen menu */}
-        <div
-          className={`fixed inset-0 z-20 bg-black bg-opacity-90 flex flex-col items-center justify-center space-y-8 text-white text-2xl h-screen transition-all duration-300 ease-in-out transform ${
-            openMenu.value ? 'opacity-100' : 'opacity-0 pointer-events-none'
-          }`}
-          onClick={handleMobileMenuClick}
+        <a class="header-cta" href="#contacto">
+          <span class="status-dot" aria-hidden="true" />
+          <span>Hablemos</span>
+          <Icon name="arrowUpRight" size={16} />
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'}
+          aria-expanded={menuOpen}
+          aria-controls="mobile-menu"
+          onClick={() => setMenuOpen((open) => !open)}
         >
-          {['Home', 'Skills', 'Projects', 'Certifications'].map((item) => (
+          <Icon name={menuOpen ? 'close' : 'menu'} size={24} />
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class={`mobile-menu ${menuOpen ? 'is-open' : ''}`}
+        aria-hidden={!menuOpen}
+        inert={!menuOpen}
+      >
+        <nav class="mobile-menu__nav" aria-label="Navegación móvil">
+          {navItems.map((item, index) => (
             <a
-              key={item}
-              href={`#${item.toLowerCase()}`}
-              className='hover:text-purple-400 transition-colors'
+              key={item.href}
+              class="mobile-menu__link"
+              href={item.href}
+              onClick={() => setMenuOpen(false)}
             >
-              {item}
+              <span class="mobile-menu__index">0{index + 1}</span>
+              <span>{item.label}</span>
+              <Icon name="arrowUpRight" size={22} />
             </a>
           ))}
-          <div
-            className='hover:text-purple-400 transition-colors'
-            onClick={() => (openAchsMenu.value = !openAchsMenu.value)}
-          >
-            Achievements
-          </div>
-          {amount.value === achievements.value.length ? (
-            <a
-              href='/secret'
-              className='text-purple-400 transition-colors'
-              style={{
-                animation: 'hueRotate 5s infinite linear',
-              }}
-              onClick={() => (isSecretPageEnabled.value = true)}
-            >
-              ???
+        </nav>
+
+        <div class="mobile-menu__footer">
+          <p class="mono-label">CANAL DE CONTACTO</p>
+          <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          <div class="mobile-menu__socials">
+            <a href={profile.github} target="_blank" rel="noopener noreferrer">
+              GitHub
             </a>
-          ) : (
-            <></>
-          )}
+            <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
+          </div>
         </div>
-      </nav>
+      </div>
     </header>
   );
 }
-
-export default Header;

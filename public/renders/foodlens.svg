@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1184 880" width="1184" height="880" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#09131f"/><stop offset=".5" stop-color="#05090f"/><stop offset="1" stop-color="#070d16"/>
+  </linearGradient>
+  <radialGradient id="ambient" cx="50%" cy="46%" r="62%">
+    <stop offset="0" stop-color="#1b76d8" stop-opacity=".4"/><stop offset=".45" stop-color="#0d2c58" stop-opacity=".2"/><stop offset="1" stop-color="#05090f" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M64 0H0V64" fill="none" stroke="#6fe8ff" stroke-opacity=".075" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="floorGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#58ceff" stop-opacity=".42"/><stop offset=".55" stop-color="#2b7fff" stop-opacity=".14"/><stop offset="1" stop-color="#2b7fff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="softGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8feeff" stop-opacity=".55"/><stop offset="1" stop-color="#8feeff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1e3348"/><stop offset=".4" stop-color="#0d1a28"/><stop offset="1" stop-color="#060c13"/>
+  </linearGradient>
+  <linearGradient id="metalEdge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#c3e6ff" stop-opacity=".9"/><stop offset=".35" stop-color="#3a5873" stop-opacity=".7"/><stop offset="1" stop-color="#0c1723" stop-opacity=".9"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0d2033"/><stop offset="1" stop-color="#050b12"/>
+  </linearGradient>
+  <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d5faff"/><stop offset=".38" stop-color="#79eaff"/><stop offset="1" stop-color="#2f8dff"/>
+  </linearGradient>
+  <linearGradient id="cyanBtn" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9bf2ff"/><stop offset=".5" stop-color="#5dd2ff"/><stop offset="1" stop-color="#2b91ef"/>
+  </linearGradient>
+  <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+    <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="glowSmall" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="20"/></filter>
+  <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity=".6"/></filter>
+
+    <clipPath id="flScreen"><rect x="164" y="146" width="282" height="576" rx="23.25"/></clipPath>
+    <linearGradient id="flCam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2a44"/><stop offset=".55" stop-color="#07131f"/><stop offset="1" stop-color="#050b12"/></linearGradient>
+    <linearGradient id="flBeam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6fe8ff" stop-opacity="0"/><stop offset=".5" stop-color="#9bf2ff" stop-opacity=".9"/><stop offset="1" stop-color="#6fe8ff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="flA" cx="38%" cy="32%" r="72%"><stop offset="0" stop-color="#b9ffd6"/><stop offset=".5" stop-color="#3fbf7f"/><stop offset="1" stop-color="#0b4a33"/></radialGradient>
+  </defs>
+<rect width="1184" height="880" fill="#060b12"/>
+<rect width="1184" height="880" fill="url(#bg)"/>
+<rect width="1184" height="880" fill="url(#ambient)"/>
+<rect width="1184" height="880" fill="url(#grid)"/>
+<circle cx="315" cy="200" r="1.2" fill="#b8e9ff" opacity="0.48"/><circle cx="232" cy="406" r="1.2" fill="#b8e9ff" opacity="0.56"/><circle cx="869" cy="356" r="1.2" fill="#b8e9ff" opacity="0.31"/><circle cx="478" cy="380" r="1.2" fill="#ffd7bd" opacity="0.41"/><circle cx="874" cy="668" r="1.2" fill="#b8e9ff" opacity="0.60"/><circle cx="337" cy="100" r="1.2" fill="#b8e9ff" opacity="0.63"/><circle cx="697" cy="735" r="1.2" fill="#b8e9ff" opacity="0.25"/><circle cx="802" cy="430" r="1.2" fill="#ffd7bd" opacity="0.30"/><circle cx="743" cy="446" r="1.2" fill="#b8e9ff" opacity="0.56"/><circle cx="113" cy="504" r="1.2" fill="#b8e9ff" opacity="0.33"/><circle cx="1121" cy="278" r="1.2" fill="#b8e9ff" opacity="0.54"/><circle cx="323" cy="560" r="2" fill="#b8e9ff" opacity="0.50"/><circle cx="1162" cy="660" r="1.2" fill="#b8e9ff" opacity="0.43"/><circle cx="1137" cy="182" r="1.2" fill="#b8e9ff" opacity="0.61"/><circle cx="869" cy="408" r="1.2" fill="#ffd7bd" opacity="0.48"/><circle cx="605" cy="588" r="1.2" fill="#b8e9ff" opacity="0.47"/><circle cx="657" cy="442" r="1.2" fill="#b8e9ff" opacity="0.65"/><circle cx="113" cy="565" r="1.2" fill="#b8e9ff" opacity="0.66"/><circle cx="592" cy="219" r="2" fill="#b8e9ff" opacity="0.66"/><circle cx="1127" cy="393" r="1.2" fill="#b8e9ff" opacity="0.63"/><circle cx="552" cy="451" r="1.2" fill="#b8e9ff" opacity="0.26"/><circle cx="1016" cy="630" r="1.2" fill="#ffd7bd" opacity="0.33"/><circle cx="655" cy="692" r="1.2" fill="#b8e9ff" opacity="0.55"/><circle cx="775" cy="509" r="1.2" fill="#b8e9ff" opacity="0.50"/><circle cx="657" cy="18" r="1.2" fill="#ffd7bd" opacity="0.65"/><circle cx="134" cy="734" r="1.2" fill="#ffd7bd" opacity="0.48"/><circle cx="95" cy="54" r="1.2" fill="#b8e9ff" opacity="0.65"/><circle cx="511" cy="77" r="1.2" fill="#ffd7bd" opacity="0.70"/><circle cx="984" cy="126" r="1.2" fill="#ffd7bd" opacity="0.26"/><circle cx="62" cy="595" r="2" fill="#b8e9ff" opacity="0.42"/><circle cx="906" cy="591" r="1.2" fill="#b8e9ff" opacity="0.47"/><circle cx="71" cy="35" r="2" fill="#ffd7bd" opacity="0.26"/><circle cx="776" cy="317" r="1.2" fill="#b8e9ff" opacity="0.58"/><circle cx="43" cy="171" r="1.2" fill="#b8e9ff" opacity="0.32"/><circle cx="819" cy="276" r="1.2" fill="#b8e9ff" opacity="0.45"/><circle cx="766" cy="647" r="1.2" fill="#b8e9ff" opacity="0.35"/><circle cx="636" cy="605" r="1.2" fill="#ffd7bd" opacity="0.67"/><circle cx="340" cy="225" r="1.2" fill="#ffd7bd" opacity="0.50"/><circle cx="615" cy="516" r="1.2" fill="#b8e9ff" opacity="0.35"/><circle cx="723" cy="119" r="1.2" fill="#b8e9ff" opacity="0.31"/><circle cx="832" cy="665" r="1.2" fill="#b8e9ff" opacity="0.33"/><circle cx="609" cy="303" r="1.2" fill="#b8e9ff" opacity="0.69"/><circle cx="258" cy="739" r="2" fill="#ffd7bd" opacity="0.59"/><circle cx="1147" cy="497" r="1.2" fill="#b8e9ff" opacity="0.71"/><circle cx="962" cy="157" r="1.2" fill="#b8e9ff" opacity="0.41"/><circle cx="945" cy="416" r="2" fill="#b8e9ff" opacity="0.44"/>
+<g opacity=".16" stroke="#6fe8ff" fill="none">
+  <path d="M0 742H1184M0 794H1184M0 838H1184"/>
+  <path d="M100 742 40 880M340 742 300 880M590 742 590 880M840 742 880 880M1084 742 1152 880"/>
+</g>
+
+    <ellipse cx="592" cy="740" rx="470" ry="64" fill="url(#floorGlow)" filter="url(#blur)"/>
+    <ellipse cx="420" cy="440" rx="380" ry="300" fill="none" stroke="#6fe8ff" stroke-opacity=".12" stroke-dasharray="4 10"/>
+    <ellipse cx="592" cy="440" rx="470" ry="124" transform="rotate(-14 592 440)" fill="none" stroke="#6fe8ff" stroke-opacity=".16"/>
+
+    
+    <g filter="url(#shadow)">
+      <rect x="150" y="120" width="310" height="640" rx="40.300000000000004" fill="url(#metal)" stroke="url(#metalEdge)" stroke-width="2"/>
+    </g>
+    <rect x="162" y="144" width="286" height="580" rx="26.35" fill="#04080d" stroke="#6fe8ff" stroke-opacity=".22"/>
+    <rect x="164" y="146" width="282" height="576" fill="#060d16"/>
+    <g clip-path="url(#flScreen)">
+        <rect x="164" y="146" width="282" height="576" fill="#060d16"/>
+        <rect x="164" y="146" width="282" height="306" fill="url(#flCam)"/>
+        <g opacity=".18" stroke="#6fe8ff">
+          <path d="M164 196H446"/><path d="M164 236H446"/><path d="M164 276H446"/><path d="M164 316H446"/><path d="M164 356H446"/><path d="M164 396H446"/><path d="M164 436H446"/>
+          <path d="M184 146V452"/><path d="M224 146V452"/><path d="M264 146V452"/><path d="M304 146V452"/><path d="M344 146V452"/><path d="M384 146V452"/><path d="M424 146V452"/>
+        </g>
+
+        <!-- scan frame -->
+        <g fill="none" stroke="#8feeff" stroke-width="3" stroke-linecap="round">
+          <path d="M214 296V264H246"/><path d="M366 264H398V296"/>
+          <path d="M398 356V390H366"/><path d="M246 390H214V356"/>
+        </g>
+        <rect x="230" y="286" width="138" height="82" rx="6" fill="#e8fbff" opacity=".95"/>
+        <rect x="242.0" y="294" width="1.5" height="66" fill="#04121c"/><rect x="245.0" y="294" width="4.5" height="58" fill="#04121c"/><rect x="251.0" y="294" width="4.5" height="66" fill="#04121c"/><rect x="257.0" y="294" width="3" height="58" fill="#04121c"/><rect x="263.0" y="294" width="4.5" height="66" fill="#04121c"/><rect x="269.0" y="294" width="4.5" height="58" fill="#04121c"/><rect x="275.0" y="294" width="3" height="58" fill="#04121c"/><rect x="279.5" y="294" width="4.5" height="66" fill="#04121c"/><rect x="285.5" y="294" width="3" height="66" fill="#04121c"/><rect x="291.5" y="294" width="3" height="66" fill="#04121c"/><rect x="297.5" y="294" width="3" height="66" fill="#04121c"/><rect x="303.5" y="294" width="1.5" height="66" fill="#04121c"/><rect x="306.5" y="294" width="1.5" height="58" fill="#04121c"/><rect x="311.0" y="294" width="1.5" height="66" fill="#04121c"/><rect x="315.5" y="294" width="4.5" height="58" fill="#04121c"/><rect x="321.5" y="294" width="1.5" height="66" fill="#04121c"/><rect x="324.5" y="294" width="3" height="66" fill="#04121c"/><rect x="329.0" y="294" width="4.5" height="66" fill="#04121c"/><rect x="335.0" y="294" width="3" height="66" fill="#04121c"/><rect x="339.5" y="294" width="4.5" height="66" fill="#04121c"/><rect x="347.0" y="294" width="1.5" height="66" fill="#04121c"/><rect x="350.0" y="294" width="1.5" height="66" fill="#04121c"/><rect x="354.5" y="294" width="4.5" height="66" fill="#04121c"/><rect x="362.0" y="294" width="4.5" height="58" fill="#04121c"/><rect x="369.5" y="294" width="1.5" height="66" fill="#04121c"/><rect x="374.0" y="294" width="3" height="58" fill="#04121c"/><rect x="378.5" y="294" width="1.5" height="66" fill="#04121c"/><rect x="383.0" y="294" width="4.5" height="58" fill="#04121c"/><rect x="389.0" y="294" width="1.5" height="66" fill="#04121c"/>
+        <text x="299" y="357" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" letter-spacing="2.4" fill="#04121c">8410123456789</text>
+        <rect x="214" y="324" width="170" height="2.5" fill="url(#flBeam)" filter="url(#glowSmall)"/>
+
+        <rect x="164" y="452" width="282" height="30" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".14"/>
+        <text x="184" y="472" text-anchor="start" font-family="'Courier New', monospace" font-size="10" font-weight="400" letter-spacing="2" fill="#6fe8ff" opacity="1">CÁMARA ACTIVA</text>
+        <circle cx="420" cy="467" r="5" fill="#78ffb8"/>
+
+        <!-- product card -->
+        <rect x="178" y="496" width="254" height="182" rx="12" fill="#08141f" stroke="#6fe8ff" stroke-opacity=".22"/>
+        <text x="192" y="528" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#f2f6fa">Yogur natural</text>
+        <text x="192" y="548" text-anchor="start" font-family="'Courier New', monospace" font-size="10" font-weight="400" letter-spacing="1" fill="#7f99af" opacity="1">Open Food Facts · 250 g</text>
+        <circle cx="398" cy="528" r="21" fill="url(#flA)" stroke="#d6ffe8" stroke-opacity=".65"/>
+        <text x="398" y="536" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#04241a">A</text>
+
+        <text x="192" y="576" text-anchor="start" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="1" fill="#8fa9bf" opacity="1">ENERGÍA</text>
+              <rect x="292" y="568" width="92" height="5" rx="2.5" fill="#16324a" opacity="1"/>
+              <rect x="292" y="568" width="42" height="5" rx="2.5" fill="#6fe8ff" opacity="0.9"/>
+              <text x="426" y="576" text-anchor="end" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="0.6" fill="#b9f5ff" opacity="1">60 kcal</text><text x="192" y="600" text-anchor="start" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="1" fill="#8fa9bf" opacity="1">PROTEÍNAS</text>
+              <rect x="292" y="592" width="92" height="5" rx="2.5" fill="#16324a" opacity="1"/>
+              <rect x="292" y="592" width="32" height="5" rx="2.5" fill="#6fe8ff" opacity="0.9"/>
+              <text x="426" y="600" text-anchor="end" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="0.6" fill="#b9f5ff" opacity="1">4,1 g</text><text x="192" y="624" text-anchor="start" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="1" fill="#8fa9bf" opacity="1">CARBOHIDRATOS</text>
+              <rect x="292" y="616" width="92" height="5" rx="2.5" fill="#16324a" opacity="1"/>
+              <rect x="292" y="616" width="57" height="5" rx="2.5" fill="#6fe8ff" opacity="0.9"/>
+              <text x="426" y="624" text-anchor="end" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="0.6" fill="#b9f5ff" opacity="1">5,8 g</text><text x="192" y="648" text-anchor="start" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="1" fill="#8fa9bf" opacity="1">GRASAS</text>
+              <rect x="292" y="640" width="92" height="5" rx="2.5" fill="#16324a" opacity="1"/>
+              <rect x="292" y="640" width="20" height="5" rx="2.5" fill="#6fe8ff" opacity="0.9"/>
+              <text x="426" y="648" text-anchor="end" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="0.6" fill="#b9f5ff" opacity="1">1,9 g</text>
+
+        <!-- tabs -->
+        <line x1="164" y1="690" x2="446" y2="690" stroke="#6fe8ff" stroke-opacity=".14"/>
+        <text x="226" y="712" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="400" letter-spacing="0.8" fill="#9bf2ff" opacity="1">Escanear</text>
+        <text x="306" y="712" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="400" letter-spacing="0.8" fill="#5d7388" opacity="1">Recientes</text>
+        <text x="386" y="712" text-anchor="middle" font-family="'Courier New', monospace" font-size="10.5" font-weight="400" letter-spacing="0.8" fill="#5d7388" opacity="1">Favoritos</text>
+        <rect x="196" y="722" width="60" height="2" rx="1" fill="#6fe8ff"/>
+      </g>
+    <rect x="271" y="150" width="68" height="14" rx="7" fill="#05090f" stroke="#6fe8ff" stroke-opacity=".22"/>
+    <rect x="174" y="138" width="3" height="44" rx="1.5" fill="#6fe8ff" opacity=".35"/>
+    <rect x="433" y="138" width="3" height="30" rx="1.5" fill="#6fe8ff" opacity=".25"/>
+  
+
+    <!-- connector -->
+    <path d="M476 330H544" stroke="#6fe8ff" stroke-opacity=".4" stroke-dasharray="4 6"/>
+    <circle cx="544" cy="330" r="4" fill="#6fe8ff"/>
+
+    <!-- product HUD -->
+    <g filter="url(#shadow)"><rect x="560" y="180" width="540" height="380" rx="12" fill="#07121d" fill-opacity="0.94" stroke="#6fe8ff" stroke-opacity="0.28"/></g>
+    
+  <line x1="560" y1="222" x2="1100" y2="222" stroke="#6fe8ff" stroke-opacity=".18"/>
+  <text x="578" y="210" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="2" fill="#6fe8ff" opacity="1">PRODUCTO / OPEN FOOD FACTS</text>
+  <text x="1082" y="210" text-anchor="end" font-family="'Courier New', monospace" font-size="10" font-weight="400" letter-spacing="1.6" fill="#5d7388" opacity="1">API v2</text>
+
+    <text x="584" y="280" text-anchor="start" font-family="Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="0" fill="#f2f6fa">Yogur natural</text>
+    <text x="584" y="306" text-anchor="start" font-family="'Courier New', monospace" font-size="10.5" font-weight="400" letter-spacing="1" fill="#7f99af" opacity="1">CÓDIGO 8410123456789 · CATEGORÍA LÁCTEOS</text>
+    <circle cx="1026" cy="282" r="34" fill="url(#flA)" stroke="#d6ffe8" stroke-opacity=".6"/>
+    <text x="1026" y="295" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="0" fill="#04241a">A</text>
+    <text x="1034" y="344" text-anchor="end" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="1.6" fill="#5d7388" opacity="1">NUTRISCORE</text>
+
+    <text x="584" y="378" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.4" fill="#9bb5c9" opacity="1">ENERGÍA</text>
+          <rect x="724" y="369" width="220" height="7" rx="3.5" fill="#12293d" opacity="1"/>
+          <rect x="724" y="369" width="101" height="7" rx="3.5" fill="#ffb38e" opacity="0.9"/>
+          <text x="1096" y="378" text-anchor="end" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.8" fill="#e6f8ff" opacity="1">60 kcal</text><text x="584" y="412" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.4" fill="#9bb5c9" opacity="1">PROTEÍNAS</text>
+          <rect x="724" y="403" width="220" height="7" rx="3.5" fill="#12293d" opacity="1"/>
+          <rect x="724" y="403" width="77" height="7" rx="3.5" fill="#6fe8ff" opacity="0.9"/>
+          <text x="1096" y="412" text-anchor="end" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.8" fill="#e6f8ff" opacity="1">4,1 g</text><text x="584" y="446" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.4" fill="#9bb5c9" opacity="1">CARBOHIDRATOS</text>
+          <rect x="724" y="437" width="220" height="7" rx="3.5" fill="#12293d" opacity="1"/>
+          <rect x="724" y="437" width="136" height="7" rx="3.5" fill="#6fe8ff" opacity="0.9"/>
+          <text x="1096" y="446" text-anchor="end" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.8" fill="#e6f8ff" opacity="1">5,8 g</text><text x="584" y="480" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.4" fill="#9bb5c9" opacity="1">GRASAS</text>
+          <rect x="724" y="471" width="220" height="7" rx="3.5" fill="#12293d" opacity="1"/>
+          <rect x="724" y="471" width="48" height="7" rx="3.5" fill="#6fe8ff" opacity="0.9"/>
+          <text x="1096" y="480" text-anchor="end" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.8" fill="#e6f8ff" opacity="1">1,9 g</text><text x="584" y="514" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.4" fill="#9bb5c9" opacity="1">SAL</text>
+          <rect x="724" y="505" width="220" height="7" rx="3.5" fill="#12293d" opacity="1"/>
+          <rect x="724" y="505" width="31" height="7" rx="3.5" fill="#6fe8ff" opacity="0.9"/>
+          <text x="1096" y="514" text-anchor="end" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.8" fill="#e6f8ff" opacity="1">0,12 g</text>
+
+    <g>
+    <rect x="584" y="500" width="118" height="28" rx="5" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="643" y="517.96" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">LÁCTEOS</text>
+  </g>
+    <g>
+    <rect x="712" y="500" width="124" height="28" rx="5" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="774" y="517.96" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">SIN GLUTEN</text>
+  </g>
+    <g>
+    <rect x="846" y="500" width="132" height="28" rx="5" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="912" y="517.96" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">FAVORITO</text>
+  </g>
+
+    <!-- scan info -->
+    <g filter="url(#shadow)"><rect x="560" y="590" width="540" height="128" rx="12" fill="#07121d" fill-opacity="0.94" stroke="#6fe8ff" stroke-opacity="0.28"/></g>
+    
+  <line x1="560" y1="630" x2="1100" y2="630" stroke="#6fe8ff" stroke-opacity=".18"/>
+  <text x="578" y="618" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="2" fill="#6fe8ff" opacity="1">ESCANEO</text>
+  <text x="1082" y="618" text-anchor="end" font-family="'Courier New', monospace" font-size="10" font-weight="400" letter-spacing="1.6" fill="#5d7388" opacity="1">1.1.1</text>
+
+    <text x="584" y="660" text-anchor="start" font-family="'Courier New', monospace" font-size="11.5" font-weight="400" letter-spacing="0.8" fill="#b9f5ff" opacity="1">Kotlin · Jetpack Compose · CameraX</text>
+    <text x="584" y="684" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.6" fill="#7f99af" opacity="1">Consulta Open Food Facts por código de barras</text>
+    <text x="584" y="704" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.6" fill="#7f99af" opacity="1">Favoritos y recientes guardados en el dispositivo</text>
+
+    <!-- floating markers -->
+    <g fill="#9bf2ff">
+      <circle cx="118" cy="220" r="3" opacity=".7"/><circle cx="520" cy="196" r="2.4" opacity=".6"/>
+      <circle cx="530" cy="690" r="2.6" opacity=".65" fill="#ffb38e"/><circle cx="1120" cy="560" r="2.6" opacity=".6"/>
+    </g>
+  
+<g fill="none" stroke="#6fe8ff" stroke-opacity=".6" stroke-width="1.2">
+  <path d="M34 64V34H64"/><path d="M1120 34H1150V64"/>
+  <path d="M34 372V416"/><path d="M1150 372V416"/>
+</g>
+<g font-family="'Courier New', monospace" letter-spacing="2.4">
+  <text x="64" y="62" font-size="15" font-weight="700" fill="#79eaff">FIG. 07 / FOODLENS</text>
+  <text x="64" y="84" font-size="11.5" fill="#93a9bd">ANDROID / KOTLIN / ESCÁNER DE CÓDIGOS DE BARRAS</text>
+  <text x="1120" y="62" font-size="12.5" fill="#93a9bd" text-anchor="end">RENDER 3D / 2026</text>
+  <text x="1120" y="84" font-size="11.5" fill="#5d7388" text-anchor="end">LOXEWYX / BLUEPRINT SERIES</text>
+</g>
+</svg>
