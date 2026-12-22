@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1184 880" width="1184" height="880" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#09131f"/><stop offset=".5" stop-color="#05090f"/><stop offset="1" stop-color="#070d16"/>
+  </linearGradient>
+  <radialGradient id="ambient" cx="50%" cy="46%" r="62%">
+    <stop offset="0" stop-color="#1b76d8" stop-opacity=".4"/><stop offset=".45" stop-color="#0d2c58" stop-opacity=".2"/><stop offset="1" stop-color="#05090f" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M64 0H0V64" fill="none" stroke="#6fe8ff" stroke-opacity=".075" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="floorGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#58ceff" stop-opacity=".42"/><stop offset=".55" stop-color="#2b7fff" stop-opacity=".14"/><stop offset="1" stop-color="#2b7fff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="softGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8feeff" stop-opacity=".55"/><stop offset="1" stop-color="#8feeff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1e3348"/><stop offset=".4" stop-color="#0d1a28"/><stop offset="1" stop-color="#060c13"/>
+  </linearGradient>
+  <linearGradient id="metalEdge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#c3e6ff" stop-opacity=".9"/><stop offset=".35" stop-color="#3a5873" stop-opacity=".7"/><stop offset="1" stop-color="#0c1723" stop-opacity=".9"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0d2033"/><stop offset="1" stop-color="#050b12"/>
+  </linearGradient>
+  <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d5faff"/><stop offset=".38" stop-color="#79eaff"/><stop offset="1" stop-color="#2f8dff"/>
+  </linearGradient>
+  <linearGradient id="cyanBtn" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9bf2ff"/><stop offset=".5" stop-color="#5dd2ff"/><stop offset="1" stop-color="#2b91ef"/>
+  </linearGradient>
+  <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+    <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="glowSmall" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="20"/></filter>
+  <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity=".6"/></filter>
+
+    <linearGradient id="wkPage" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1624"/><stop offset="1" stop-color="#060d16"/></linearGradient>
+    <linearGradient id="wkCurve" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f9dff"/><stop offset=".55" stop-color="#79eaff"/><stop offset="1" stop-color="#d5faff"/></linearGradient>
+  </defs>
+<rect width="1184" height="880" fill="#060b12"/>
+<rect width="1184" height="880" fill="url(#bg)"/>
+<rect width="1184" height="880" fill="url(#ambient)"/>
+<rect width="1184" height="880" fill="url(#grid)"/>
+<circle cx="291" cy="346" r="1.2" fill="#b8e9ff" opacity="0.50"/><circle cx="671" cy="523" r="1.2" fill="#ffd7bd" opacity="0.58"/><circle cx="812" cy="132" r="1.2" fill="#b8e9ff" opacity="0.58"/><circle cx="830" cy="291" r="1.2" fill="#ffd7bd" opacity="0.50"/><circle cx="131" cy="38" r="1.2" fill="#ffd7bd" opacity="0.70"/><circle cx="1029" cy="279" r="1.2" fill="#ffd7bd" opacity="0.66"/><circle cx="528" cy="566" r="1.2" fill="#b8e9ff" opacity="0.69"/><circle cx="913" cy="127" r="2" fill="#b8e9ff" opacity="0.49"/><circle cx="953" cy="332" r="1.2" fill="#b8e9ff" opacity="0.31"/><circle cx="169" cy="473" r="1.2" fill="#b8e9ff" opacity="0.44"/><circle cx="893" cy="604" r="1.2" fill="#b8e9ff" opacity="0.32"/><circle cx="571" cy="443" r="1.2" fill="#ffd7bd" opacity="0.41"/><circle cx="818" cy="196" r="1.2" fill="#b8e9ff" opacity="0.31"/><circle cx="86" cy="551" r="1.2" fill="#b8e9ff" opacity="0.61"/><circle cx="1153" cy="181" r="1.2" fill="#ffd7bd" opacity="0.35"/><circle cx="602" cy="88" r="1.2" fill="#b8e9ff" opacity="0.26"/><circle cx="194" cy="300" r="1.2" fill="#b8e9ff" opacity="0.48"/><circle cx="250" cy="333" r="1.2" fill="#ffd7bd" opacity="0.59"/><circle cx="121" cy="725" r="1.2" fill="#b8e9ff" opacity="0.58"/><circle cx="935" cy="490" r="1.2" fill="#ffd7bd" opacity="0.68"/><circle cx="596" cy="136" r="1.2" fill="#b8e9ff" opacity="0.58"/><circle cx="281" cy="547" r="2" fill="#b8e9ff" opacity="0.41"/><circle cx="1095" cy="566" r="1.2" fill="#ffd7bd" opacity="0.54"/><circle cx="418" cy="157" r="1.2" fill="#b8e9ff" opacity="0.41"/><circle cx="446" cy="568" r="1.2" fill="#b8e9ff" opacity="0.44"/><circle cx="76" cy="730" r="1.2" fill="#b8e9ff" opacity="0.72"/><circle cx="107" cy="591" r="1.2" fill="#b8e9ff" opacity="0.25"/><circle cx="1137" cy="2" r="1.2" fill="#ffd7bd" opacity="0.57"/><circle cx="115" cy="426" r="1.2" fill="#b8e9ff" opacity="0.63"/><circle cx="72" cy="154" r="1.2" fill="#b8e9ff" opacity="0.40"/><circle cx="962" cy="517" r="1.2" fill="#b8e9ff" opacity="0.36"/><circle cx="1145" cy="528" r="1.2" fill="#b8e9ff" opacity="0.71"/><circle cx="1120" cy="262" r="1.2" fill="#ffd7bd" opacity="0.66"/><circle cx="1068" cy="34" r="1.2" fill="#b8e9ff" opacity="0.47"/><circle cx="177" cy="498" r="2" fill="#b8e9ff" opacity="0.70"/><circle cx="54" cy="269" r="1.2" fill="#b8e9ff" opacity="0.48"/><circle cx="180" cy="747" r="1.2" fill="#b8e9ff" opacity="0.39"/><circle cx="966" cy="148" r="1.2" fill="#b8e9ff" opacity="0.63"/><circle cx="82" cy="200" r="1.2" fill="#b8e9ff" opacity="0.35"/><circle cx="769" cy="455" r="1.2" fill="#b8e9ff" opacity="0.61"/><circle cx="397" cy="76" r="2" fill="#ffd7bd" opacity="0.65"/><circle cx="286" cy="660" r="1.2" fill="#b8e9ff" opacity="0.27"/><circle cx="880" cy="581" r="1.2" fill="#b8e9ff" opacity="0.51"/><circle cx="430" cy="606" r="1.2" fill="#b8e9ff" opacity="0.39"/><circle cx="621" cy="298" r="1.2" fill="#b8e9ff" opacity="0.64"/><circle cx="193" cy="361" r="1.2" fill="#b8e9ff" opacity="0.54"/>
+<g opacity=".16" stroke="#6fe8ff" fill="none">
+  <path d="M0 742H1184M0 794H1184M0 838H1184"/>
+  <path d="M100 742 40 880M340 742 300 880M590 742 590 880M840 742 880 880M1084 742 1152 880"/>
+</g>
+
+    <ellipse cx="592" cy="470" rx="480" ry="290" fill="url(#floorGlow)" opacity=".55" filter="url(#blur)"/>
+
+    <!-- wiki window -->
+    <g filter="url(#shadow)"><rect x="104" y="160" width="976" height="560" rx="14" fill="url(#wkPage)" stroke="#6fe8ff" stroke-opacity=".32"/></g>
+    <rect x="104" y="160" width="976" height="560" rx="14" fill="none" stroke="#6fe8ff" stroke-opacity=".28"/>
+    <line x1="104" y1="204" x2="1080" y2="204" stroke="#6fe8ff" stroke-opacity=".2"/>
+    <circle cx="132" cy="182" r="5" fill="#ff8a5c"/><circle cx="150" cy="182" r="5" fill="#ffd166"/><circle cx="168" cy="182" r="5" fill="#78ffb8"/>
+    <rect x="330" y="169" width="520" height="26" rx="13" fill="#08131f" stroke="#6fe8ff" stroke-opacity=".18"/>
+    <text x="352" y="186" text-anchor="start" font-family="'Courier New', monospace" font-size="10.5" font-weight="400" letter-spacing="0.8" fill="#7f99af" opacity="1">loxewyx.github.io/Wikinox/</text>
+    <text x="1058" y="186" text-anchor="end" font-family="'Courier New', monospace" font-size="10" font-weight="400" letter-spacing="1.6" fill="#6fe8ff" opacity="1">ES / EN</text>
+
+    <!-- sidebar -->
+    <rect x="105" y="205" width="214" height="514" fill="#07121d" opacity=".72"/>
+    <line x1="319" y1="205" x2="319" y2="719" stroke="#6fe8ff" stroke-opacity=".18"/>
+    <text x="128" y="242" text-anchor="start" font-family="'Courier New', monospace" font-size="10.5" font-weight="400" letter-spacing="2.2" fill="#6fe8ff" opacity="1">MATEMÁTICAS</text>
+    <g>
+          <rect x="120" y="258" width="184" height="34" rx="7" fill="transparent" stroke="transparent" stroke-opacity=".4"/>
+          
+          <text x="138" y="282" text-anchor="start" font-family="Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0" fill="#8fa9bf">Álgebra</text>
+        </g><g>
+          <rect x="120" y="300" width="184" height="34" rx="7" fill="rgba(111,232,255,0.12)" stroke="#6fe8ff" stroke-opacity=".4"/>
+          <rect x="120" y="300" width="3" height="34" rx="1.5" fill="#6fe8ff"/>
+          <text x="138" y="324" text-anchor="start" font-family="Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0" fill="#f2f6fa">Cálculo</text>
+        </g><g>
+          <rect x="120" y="342" width="184" height="34" rx="7" fill="transparent" stroke="transparent" stroke-opacity=".4"/>
+          
+          <text x="138" y="366" text-anchor="start" font-family="Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0" fill="#8fa9bf">Geometría</text>
+        </g><g>
+          <rect x="120" y="384" width="184" height="34" rx="7" fill="transparent" stroke="transparent" stroke-opacity=".4"/>
+          
+          <text x="138" y="408" text-anchor="start" font-family="Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0" fill="#8fa9bf">Probabilidad</text>
+        </g><g>
+          <rect x="120" y="426" width="184" height="34" rx="7" fill="transparent" stroke="transparent" stroke-opacity=".4"/>
+          
+          <text x="138" y="450" text-anchor="start" font-family="Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0" fill="#8fa9bf">Estadística</text>
+        </g><g>
+          <rect x="120" y="468" width="184" height="34" rx="7" fill="transparent" stroke="transparent" stroke-opacity=".4"/>
+          
+          <text x="138" y="492" text-anchor="start" font-family="Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0" fill="#8fa9bf">Álgebra lineal</text>
+        </g>
+    <line x1="128" y1="556" x2="296" y2="556" stroke="#6fe8ff" stroke-opacity=".14"/>
+    <text x="128" y="584" text-anchor="start" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="1.8" fill="#5d7388" opacity="1">DIFICULTAD</text>
+    <g>
+    <rect x="128" y="598" width="54" height="25" rx="5" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="155" y="613.56" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">Básico</text>
+  </g><g>
+    <rect x="186" y="598" width="54" height="25" rx="5" fill="rgba(111,232,255,0.16)" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="213" y="613.56" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">Medio</text>
+  </g><g>
+    <rect x="244" y="598" width="54" height="25" rx="5" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="271" y="613.56" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">Avanzado</text>
+  </g>
+
+    <!-- article -->
+    <text x="352" y="246" text-anchor="start" font-family="'Courier New', monospace" font-size="10" font-weight="400" letter-spacing="2" fill="#6fe8ff" opacity="1">CÁLCULO / TEMA 03</text>
+    <text x="352" y="290" text-anchor="start" font-family="Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="0" fill="#f2f6fa">Derivada</text>
+    <rect x="352" y="310" width="330" height="6" rx="3" fill="#12293d" opacity="1"/>
+    <rect x="352" y="326" width="250" height="6" rx="3" fill="#12293d" opacity="1"/>
+
+    <!-- formula block -->
+    <rect x="352" y="352" width="344" height="112" rx="10" fill="#08131f" stroke="#6fe8ff" stroke-opacity=".22"/>
+    <text x="378" y="410" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#e9fbff">f′(x) = lim</text>
+    <text x="500" y="420" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#9bf2ff">h→0</text>
+    <text x="576" y="400" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#e9fbff">f(x + h) − f(x)</text>
+    <line x1="530" y1="410" x2="662" y2="410" stroke="#9bf2ff" stroke-opacity=".8" stroke-width="1.6"/>
+    <text x="596" y="438" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="#e9fbff">h</text>
+
+    <!-- body lines -->
+    <rect x="352" y="496" width="340" height="7" rx="3.5" fill="#16324a" opacity="1"/>
+    <rect x="352" y="514" width="310" height="7" rx="3.5" fill="#16324a" opacity="1"/>
+    <rect x="352" y="532" width="262" height="7" rx="3.5" fill="#16324a" opacity="1"/>
+    <rect x="352" y="566" width="300" height="7" rx="3.5" fill="#16324a" opacity="1"/>
+    <rect x="352" y="584" width="210" height="7" rx="3.5" fill="#16324a" opacity="1"/>
+
+    <g>
+    <rect x="352" y="624" width="92" height="28" rx="5" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="398" y="641.96" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">LÍMITES</text>
+  </g>
+    <g>
+    <rect x="454" y="624" width="104" height="28" rx="5" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="506" y="641.96" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">FUNCIONES</text>
+  </g>
+    <g>
+    <rect x="568" y="624" width="112" height="28" rx="5" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="624" y="641.96" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">GRÁFICAS</text>
+  </g>
+
+    <!-- plot card -->
+    <g filter="url(#shadow)"><rect x="724" y="228" width="330" height="300" rx="12" fill="#07121d" fill-opacity="0.94" stroke="#6fe8ff" stroke-opacity="0.28"/></g>
+    
+  <line x1="724" y1="268" x2="1054" y2="268" stroke="#6fe8ff" stroke-opacity=".18"/>
+  <text x="742" y="256" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="2" fill="#6fe8ff" opacity="1">GRÁFICA INTERACTIVA</text>
+  <text x="1036" y="256" text-anchor="end" font-family="'Courier New', monospace" font-size="10" font-weight="400" letter-spacing="1.6" fill="#5d7388" opacity="1">KATEX</text>
+
+    <!-- axes grid -->
+    <g opacity=".2" stroke="#6fe8ff">
+      <path d="M756 296V490"/><path d="M800 296V490"/><path d="M844 296V490"/><path d="M888 296V490"/><path d="M932 296V490"/><path d="M976 296V490"/><path d="M1020 296V490"/>
+      <path d="M756 296H1020"/><path d="M756 344.5H1020"/><path d="M756 393H1020"/><path d="M756 441.5H1020"/><path d="M756 490H1020"/>
+    </g>
+    <path d="M756 490H1020M756 490V296" stroke="#9bb5c9" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M756 392H1020" stroke="#6fe8ff" stroke-opacity=".2" stroke-dasharray="4 5"/>
+    <!-- curve f(x) = x^2 -->
+    <path d="M762 488 C 810 484 842 462 868 420 C 892 382 910 338 924 298" fill="none" stroke="url(#wkCurve)" stroke-width="3.4" filter="url(#glowSmall)"/>
+    <circle cx="888" cy="380" r="6" fill="#d5faff" stroke="#07131f" stroke-width="2"/>
+    <path d="M866 458 L950 330" stroke="#ffb38e" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="6 5"/>
+    <text x="776" y="318" text-anchor="start" font-family="'Courier New', monospace" font-size="12" font-weight="400" letter-spacing="1" fill="#9bf2ff" opacity="1">f(x) = x²</text>
+    <text x="1008" y="512" text-anchor="end" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1" fill="#7f99af" opacity="1">x</text>
+    <text x="744" y="500" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="1" fill="#7f99af" opacity="1">y</text>
+    <text x="742" y="500" text-anchor="start" font-family="'Courier New', monospace" font-size="9" font-weight="400" letter-spacing="1.4" fill="#ffb38e" opacity="1">TANGENTE EN x₁</text>
+
+    <!-- footer note -->
+    <g filter="url(#shadow)"><rect x="724" y="550" width="330" height="134" rx="12" fill="#07121d" fill-opacity="0.94" stroke="#6fe8ff" stroke-opacity="0.28"/></g>
+    <text x="746" y="582" text-anchor="start" font-family="'Courier New', monospace" font-size="10.5" font-weight="400" letter-spacing="1.8" fill="#9bf2ff" opacity="1">OPEN SOURCE · WIKI</text>
+    <text x="746" y="610" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.5" fill="#b9f5ff" opacity="1">Temas, categorías y niveles</text>
+    <text x="746" y="632" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.5" fill="#8fa9bf" opacity="1">Fórmulas con KaTeX y remark-math</text>
+    <text x="746" y="654" text-anchor="start" font-family="'Courier New', monospace" font-size="11" font-weight="400" letter-spacing="0.5" fill="#8fa9bf" opacity="1">Gráficas con function-plot</text>
+    <g>
+    <rect x="938" y="570" width="98" height="26" rx="5" fill="#07131f" stroke="#6fe8ff" stroke-opacity=".38"/>
+    <text x="987" y="586.42" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" font-weight="400" letter-spacing="1.2" fill="#9bf2ff" opacity="1">PREACT</text>
+  </g>
+
+    <g fill="#9bf2ff">
+      <circle cx="86" cy="300" r="3" opacity=".6"/><circle cx="1096" cy="250" r="2.4" opacity=".55"/>
+      <circle cx="640" cy="752" r="2.6" opacity=".6" fill="#ffb38e"/><circle cx="1120" cy="650" r="2.6" opacity=".55"/>
+    </g>
+  
+<g fill="none" stroke="#6fe8ff" stroke-opacity=".6" stroke-width="1.2">
+  <path d="M34 64V34H64"/><path d="M1120 34H1150V64"/>
+  <path d="M34 372V416"/><path d="M1150 372V416"/>
+</g>
+<g font-family="'Courier New', monospace" letter-spacing="2.4">
+  <text x="64" y="62" font-size="15" font-weight="700" fill="#79eaff">FIG. 06 / WIKINOX</text>
+  <text x="64" y="84" font-size="11.5" fill="#93a9bd">WEB / PREACT + TYPESCRIPT / WIKI DE MATEMÁTICAS</text>
+  <text x="1120" y="62" font-size="12.5" fill="#93a9bd" text-anchor="end">RENDER 3D / 2026</text>
+  <text x="1120" y="84" font-size="11.5" fill="#5d7388" text-anchor="end">LOXEWYX / BLUEPRINT SERIES</text>
+</g>
+</svg>
